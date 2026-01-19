@@ -63,8 +63,8 @@ We label the spins row by row. For example, the spin at position (i, j) in the 2
 
 The spin in the i-th row and j-th column is labeled as $p = i \times 5 + j$. Since the adjacency matrix is symmetric, we only need to specify the upper triangular part. The neighbors of this spin are (if not on the boundary):
 
-- Right: $(i, j+1) \rightarrow k+1$
-- Down: $(i+1, j) \rightarrow k + N_x$
+- Right: $(i, j+1) \rightarrow p+1$
+- Down: $(i+1, j) \rightarrow p + N_x$
   
 When it refers to the boundary, we only include the valid neighbours. If $p+1$ can be divisible by $N_x$, it means the spin is on the right boundary, so we do not include the right neighbor. Similarly, if $p + N_x$ exceeds $N_t - 1$, it means the spin is on the bottom boundary, so we do not include the down neighbor.
 
@@ -75,7 +75,7 @@ If we want to apply periodic boundary conditions, we can connect the spins on th
 
 The matrix plot of a $4\times 5$ square spin film with periodic boundary conditions is shown below (the periodic connections are colored differently):
 
-![alt](url)
+![Exchange coupling matrix of a 4x5 square spin lattice with periodic boundary conditions](https://github.com/TTSky98/magbox/wiki/images/Jmtx_2D_pd.png)
 
 ### 3D square spin lattice
 
@@ -135,4 +135,4 @@ These spins should not include the corresponding neighbors. With periodic bounda
 
 The matrix plot of a $3\times 4\times 5$ square spin lattice with periodic boundary conditions is shown below (the periodic connections are colored differently):
 
-![alt](url)
+![Exchange coupling matrix of a 3x4x5 square spin lattice with periodic boundary conditions](https://github.com/TTSky98/magbox/wiki/images/Jmtx_3D_pd.png)
