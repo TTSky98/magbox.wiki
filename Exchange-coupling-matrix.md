@@ -1,0 +1,1 @@
+Exchange coupling matrix is designed to be a adjective matrix 
