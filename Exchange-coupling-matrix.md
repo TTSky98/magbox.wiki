@@ -9,7 +9,8 @@ For the most common nearest-neighbor Heisenberg model, the non-zero elements of 
 ### Spin chain
 
 We start with a line with $N$ spins. The spins are indexed from $0$ to $N-1$. For spin i, its neighbors are $i-1$ and $i+1$, except for the boundary spins ($0$ and $N-1$) which have only one neighbor each. The adjacency matrix is a $N \times N$, where only subdiagonal and upper diagonal elements are non-zero,
-\[
+```math
+$$
     \text{Jmtx}=\frac12 \begin{pmatrix}
         0 & 1 & 0 & 0 & \cdots & 0 \\
         1 & 0 & 1 & 0 & \cdots & 0 \\
@@ -18,11 +19,13 @@ We start with a line with $N$ spins. The spins are indexed from $0$ to $N-1$. Fo
         \vdots & \vdots & \vdots & \vdots & \ddots & 1 \\
         0 & 0 & 0 & 0 & 1 & 0
     \end{pmatrix}.
-\]
+$$
+```
 The factor of $\frac12$ is included to avoid double counting the interactions when summing over all pairs of spins.
 
 If we want the two end of the chain to be connected (periodic boundary condition), we can set the elements at (0, N-1) and (N-1, 0) to be 1 as well,
-\[
+```math    
+$$
     \text{Jmtx}=\frac12 \begin{pmatrix}
         0 & 1 & 0 & 0 & \cdots & 1 \\
         1 & 0 & 1 & 0 & \cdots & 0 \\
@@ -31,7 +34,8 @@ If we want the two end of the chain to be connected (periodic boundary condition
         \vdots & \vdots & \vdots & \vdots & \ddots & 1 \\
         1 & 0 & 0 & 0 & 1 & 0
     \end{pmatrix}.
-\]
+$$
+```
 This matrix is very sparse, with only $2N$ non-zero elements out of a total of $N^2$ elements. We can store it efficiently using sparse matrix formats such as Compressed Sparse Row (CSR) or Coordinate List (COO). Currently, only the COO format is supported.
 
 ### square spin film
@@ -71,7 +75,7 @@ If we want to apply periodic boundary conditions, we can connect the spins on th
 
 The matrix plot of a $4\times 5$ square spin film with periodic boundary conditions is shown below (the periodic connections are colored differently):
 
-![Exchange coupling matrix of a 4x5 square spin film with periodic boundary conditions](./images/Jmtx_2D_pd.png)
+![alt](url)
 
 ### 3D square spin lattice
 
@@ -131,4 +135,4 @@ These spins should not include the corresponding neighbors. With periodic bounda
 
 The matrix plot of a $3\times 4\times 5$ square spin lattice with periodic boundary conditions is shown below (the periodic connections are colored differently):
 
-![Exchange coupling matrix of a 3x4x5 square spin lattice with periodic boundary conditions](./images/Jmtx_3D_pd.png)
+![alt](url)
